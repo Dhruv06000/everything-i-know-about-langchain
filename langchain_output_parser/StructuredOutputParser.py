@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 from langchain_core.prompts import PromptTemplate
 from langchain_classic.output_parsers import StructuredOutputParser, ResponseSchema
 
+
 load_dotenv()
 
 # Define the model
